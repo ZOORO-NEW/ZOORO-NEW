@@ -10,6 +10,7 @@ We design reusable "thinking engines" that combine **platform-native virality** 
 
 - **[qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer)** ⭐ — One article → 6 platforms. The "repurpose-everywhere" engine.
 - **[qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis)** — RFM, cohort, funnel, AARRR, HEART, Porter's 5 forces, SWOT, PEST — Markdown reports + Python script.
+- **[qianjin-sticker-pack](https://github.com/ZOORO-NEW/qianjin-sticker-pack)** — Turn any IP mascot into a ready-to-share sticker/emoji pack (240×240, baked captions).
 - **[qianjin-skill-store](https://github.com/ZOORO-NEW/qianjin-skill-store)** — The curated index of every skill below.
 
 ---
@@ -38,6 +39,7 @@ We design reusable "thinking engines" that combine **platform-native virality** 
 | [qianjin-ip-design](https://github.com/ZOORO-NEW/qianjin-ip-design) | IP character design system — 6 styles × 8 rules, CN/EN prompts |
 | [qianjin-photography](https://github.com/ZOORO-NEW/qianjin-photography) | Photography engine: portrait/landscape/street prompts + image-gen + auto copywriting |
 | [qianjin-shanhaijing-pet](https://github.com/ZOORO-NEW/qianjin-shanhaijing-pet) | Mythical-beast pet prompt generator (Shan Hai Jing) → CN/EN 3D & painting prompts |
+| [qianjin-sticker-pack](https://github.com/ZOORO-NEW/qianjin-sticker-pack) | Turn an IP mascot into a full sticker/emoji pack — 6 themes × 12 stickers (240×240), baked-in captions, image-to-image consistency |
 
 ### 💼 Business & Data
 | Skill | What it does |
@@ -82,6 +84,6 @@ All skills follow the **`qianjin-`** prefix — part of the "前进 / Qianjin" A
 
 我们把"平台爆款节奏"和"真功夫"结合——无论是把一篇文章变成六个平台的原生内容，还是用 AARRR 漏斗给你的销售数据做诊断。
 
-**旗舰技能**：[qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer)（⭐ 最多）、[qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis)、[qianjin-skill-store](https://github.com/ZOORO-NEW/qianjin-skill-store)（技能商店总入口）。
+**旗舰技能**：[qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer)（⭐ 最多）、[qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis)、[qianjin-sticker-pack](https://github.com/ZOORO-NEW/qianjin-sticker-pack)（IP→表情包）、[qianjin-skill-store](https://github.com/ZOORO-NEW/qianjin-skill-store)（技能商店总入口）。
 
 所有技能统一 `qianjin-` 前缀，已补全 `topics` 标签，欢迎 Star / Fork / 提 Issue。
