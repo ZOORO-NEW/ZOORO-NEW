@@ -1,62 +1,87 @@
-# 👋 欢迎来到 qianjin 技能工厂 · ZOORO-NEW
+# ZOORO-NEW · Qianjin AI Skills
 
-> 前进系列 **AI 技能库** —— 一套面向「内容创作 · 运营增长 · 设计视觉 · 商业数据 · 文化研究 · 自动化」的可复用 AI 技能（Skill）。
-> 全部基于 WorkBuddy / CodeBuddy 智能体运行，纯 Markdown 知识包，可跨平台复用。
+> An open-source ecosystem of **18 AI agent skills** built for [WorkBuddy](https://www.workbuddy.cn) / CodeBuddy — covering content creation, growth analytics, visual design, business data, cultural research, and automation.
 
-## 🌟 旗舰技能
-- **[qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer)** ⭐8 — 一篇文章自动变 6 平台爆款内容（公众号 / 小红书 / 知乎 / B站 / 视频号 / 抖音）
+We design reusable "thinking engines" that combine **platform-native virality** with **real craft** — whether that's turning one article into six platform-native posts, or running an AARRR funnel diagnosis on your sales data.
 
-## 📚 技能全景（18 个，全部 `qianjin-` 前缀）
+---
 
-### 🖋 内容创作
-| 技能 | 一句话定位 |
-|------|-----------|
-| [qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer) | 一鱼多吃：长文自动拆成 6 平台爆款 |
-| [qianjin-writer](https://github.com/ZOORO-NEW/qianjin-writer) | 前进写作引擎：专业文笔 × 自媒体爆款基因 |
-| [qianjin-novel-writer](https://github.com/ZOORO-NEW/qianjin-novel-writer) | 网文/小说写作：爽感与文采兼得的爆款引擎 |
-| [qianjin-oral-video](https://github.com/ZOORO-NEW/qianjin-oral-video) | 长文案转口播视频：脚本 + 动画 + 配音 + 字幕 |
-| [qianjin-social-card-skill](https://github.com/ZOORO-NEW/qianjin-social-card-skill) | 长文案自动排版为公众号/小红书图文卡片 |
+## 🌟 Featured
 
-### 📈 运营增长
-| 技能 | 一句话定位 |
-|------|-----------|
-| [qianjin-trending-hunter](https://github.com/ZOORO-NEW/qianjin-trending-hunter) | 热点选题猎手：8 大行业爆款选题研究 |
-| [qianjin-wechat-analyzer](https://github.com/ZOORO-NEW/qianjin-wechat-analyzer) | 公众号运营分析：定位 / 数据 / 选题计划 |
-| [qianjin-platform-analytics](https://github.com/ZOORO-NEW/qianjin-platform-analytics) | 抖音/快手/小红书/B站等平台数据分析与运营建议 |
+- **[qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer)** ⭐ — One article → 6 platforms. The "repurpose-everywhere" engine.
+- **[qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis)** — RFM, cohort, funnel, AARRR, HEART, Porter's 5 forces, SWOT, PEST — Markdown reports + Python script.
+- **[qianjin-skill-store](https://github.com/ZOORO-NEW/qianjin-skill-store)** — The curated index of every skill below.
 
-### 🎨 设计视觉
-| 技能 | 一句话定位 |
-|------|-----------|
-| [qianjin-ip-design](https://github.com/ZOORO-NEW/qianjin-ip-design) | IP 形象设计系统：6 风格 × 8 维规则提示词 |
-| [qianjin-photography](https://github.com/ZOORO-NEW/qianjin-photography) | 摄影创作助手：生图提示词 + 出片文案 + 评价 |
-| [qianjin-shanhaijing-pet](https://github.com/ZOORO-NEW/qianjin-shanhaijing-pet) | 神兽宠物提示词生成器：国风/萌系/暗黑三版 |
-| [qianjin-social-card-skill](https://github.com/ZOORO-NEW/qianjin-social-card-skill) | 社交图文卡片生成（见内容创作） |
+---
 
-### 💼 商业数据
-| 技能 | 一句话定位 |
-|------|-----------|
-| [qianjin-commerce-toolkit](https://github.com/ZOORO-NEW/qianjin-commerce-toolkit) | 商业运营工具箱：方案 / 报表 / 电商策划 |
-| [qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis) | 数据分析专家：RFM/同期群/AARRR/HEART/波特五力/SWOT/PEST |
+## 📚 The Skills
 
-### 🏛 文化研究
-| 技能 | 一句话定位 |
-|------|-----------|
-| [qianjin-celebrity-spirit](https://github.com/ZOORO-NEW/qianjin-celebrity-spirit) | 名人/人物精神内核解析 |
-| [qianjin-yixue-research](https://github.com/ZOORO-NEW/qianjin-yixue-research) | 易学文化研究：国学八字排盘与解读 |
+### 🖊 Content Creation
+| Skill | What it does |
+|-------|--------------|
+| [qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer) | One long-form piece → native content for WeChat / Xiaohongshu (RED) / Zhihu / Bilibili / Video Account / Douyin |
+| [qianjin-writer](https://github.com/ZOORO-NEW/qianjin-writer) | Writing engine blending People's Daily / Xinhua prose with viral social-media instincts (14 official styles) |
+| [qianjin-novel-writer](https://github.com/ZOORO-NEW/qianjin-novel-writer) | Web-novel writing: platform pacing (Fanqie / Qidian / Zhihu Yanxuan) + literary craft, multi-layer reversals |
+| [qianjin-oral-video](https://github.com/ZOORO-NEW/qianjin-oral-video) | Long copy → spoken-word video: auto script + Manim animation + edge-tts voiceover + subtitles |
+| [qianjin-social-card-skill](https://github.com/ZOORO-NEW/qianjin-social-card-skill) | Social Card Generator — auto-layouts long copy into 3:4 shareable cards (6 styles) |
 
-### 🔧 自动化
-| 技能 | 一句话定位 |
-|------|-----------|
-| [qianjin-ima-sync](https://github.com/ZOORO-NEW/qianjin-ima-sync) | 成果自动备份到腾讯 ima 知识库 |
-| [qianjin-automation-sync](https://github.com/ZOORO-NEW/qianjin-automation-sync) | 自动化任务与技能跨设备备份同步 |
+### 📈 Growth & Analytics
+| Skill | What it does |
+|-------|--------------|
+| [qianjin-trending-hunter](https://github.com/ZOORO-NEW/qianjin-trending-hunter) | Trending-topic & viral-idea hunter across 8 industries (China + global angles) |
+| [qianjin-wechat-analyzer](https://github.com/ZOORO-NEW/qianjin-wechat-analyzer) | WeChat Official Account analytics: positioning, article scraping, operation planning |
+| [qianjin-platform-analytics](https://github.com/ZOORO-NEW/qianjin-platform-analytics) | Multi-platform self-media benchmarking (Douyin / Kuaishou / WeChat / Xiaohongshu / Bilibili) |
 
-## 🔗 完整索引
-👉 **[qianjin-skill-store](https://github.com/ZOORO-NEW/qianjin-skill-store)** —— 技能商店总入口（分组 / 定位 / 安装 / 使用说明）
+### 🎨 Design & Visual
+| Skill | What it does |
+|-------|--------------|
+| [qianjin-ip-design](https://github.com/ZOORO-NEW/qianjin-ip-design) | IP character design system — 6 styles × 8 rules, CN/EN prompts |
+| [qianjin-photography](https://github.com/ZOORO-NEW/qianjin-photography) | Photography engine: portrait/landscape/street prompts + image-gen + auto copywriting |
+| [qianjin-shanhaijing-pet](https://github.com/ZOORO-NEW/qianjin-shanhaijing-pet) | Mythical-beast pet prompt generator (Shan Hai Jing) → CN/EN 3D & painting prompts |
 
-## 📦 如何使用
-1. 克隆或复制技能仓库到本地 `skills/` 目录；
-2. 在 WorkBuddy / CodeBuddy 等支持 Skill 的智能体中直接对话触发；
-3. 或把 `SKILL.md` 内容作为 System Prompt 复制到任意大模型平台使用。
+### 💼 Business & Data
+| Skill | What it does |
+|-------|--------------|
+| [qianjin-commerce-toolkit](https://github.com/ZOORO-NEW/qianjin-commerce-toolkit) | E-commerce & brand ops: PPT plans + data reports + Taobao/Douyin/private-domain campaigns |
+| [qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis) | Data-analysis for e-commerce / user / sales — 8 analysis models, reports + Python script |
 
-## 🏷️ 命名约定
-所有技能以 `qianjin-` 前缀发布，并统一打 `skill` / `ai` / `workbuddy` 标签，便于检索与统一管理。
+### 🏛 Culture & Research
+| Skill | What it does |
+|-------|--------------|
+| [qianjin-celebrity-spirit](https://github.com/ZOORO-NEW/qianjin-celebrity-spirit) | Extract the spiritual core of historical & famous figures — fresh interpretive lenses |
+| [qianjin-yixue-research](https://github.com/ZOORO-NEW/qianjin-yixue-research) | Yixue (I Ching) cultural research — Bazi charting + cultural interpretation |
+
+### 🔧 Automation & Infra
+| Skill | What it does |
+|-------|--------------|
+| [qianjin-ima-sync](https://github.com/ZOORO-NEW/qianjin-ima-sync) | Auto-backup WorkBuddy outputs to Tencent ima knowledge base (official OpenAPI) |
+| [qianjin-automation-sync](https://github.com/ZOORO-NEW/qianjin-automation-sync) | Cross-device backup/sync for automations & installed skills |
+
+---
+
+## 🚀 How to use
+
+These skills are Markdown knowledge packages. You can:
+
+1. **In WorkBuddy / CodeBuddy** — drop the skill folder into `~/.workbuddy/skills/` (user-level) and chat naturally, e.g. *"analyze this order sheet"* or *"repurpose this article for Xiaohongshu"*.
+2. **Cross-platform** — copy any `SKILL.md` into a System Prompt / agent config on OpenClaw, Claude, ChatGPT, etc.
+
+## 🏷 Topics
+
+Every repo is tagged with `skill`, `ai`, `workbuddy`, `qianjin` plus domain tags (e.g. `data-analysis`, `rfm`, `aarrr`, `writing`) for discoverability.
+
+## 📌 Naming convention
+
+All skills follow the **`qianjin-`** prefix — part of the "前进 / Qianjin" AI skill family by ZOORO-NEW.
+
+---
+
+# ZOORO-NEW · 前进系列 AI 技能
+
+> 一套面向 [WorkBuddy](https://www.workbuddy.cn) / CodeBuddy 的 **18 个开源 AI 技能**，覆盖内容创作、增长分析、视觉设计、商业数据、文化研究、自动化。
+
+我们把"平台爆款节奏"和"真功夫"结合——无论是把一篇文章变成六个平台的原生内容，还是用 AARRR 漏斗给你的销售数据做诊断。
+
+**旗舰技能**：[qianjin-content-repurposer](https://github.com/ZOORO-NEW/qianjin-content-repurposer)（⭐ 最多）、[qianjin-data-analysis](https://github.com/ZOORO-NEW/qianjin-data-analysis)、[qianjin-skill-store](https://github.com/ZOORO-NEW/qianjin-skill-store)（技能商店总入口）。
+
+所有技能统一 `qianjin-` 前缀，已补全 `topics` 标签，欢迎 Star / Fork / 提 Issue。
